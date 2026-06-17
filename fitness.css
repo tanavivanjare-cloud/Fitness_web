@@ -1,0 +1,153 @@
+/* Universal Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-color: white;
+}
+
+/* 1. NAVBAR CUSTOM OVERRIDES */
+.bg-black {
+    background-color: #000000 !important; /* Forces background to stay solid black */
+}
+
+.logo-circle {
+    background-color: #21e561; 
+    width: 32px; 
+    height: 32px; 
+    border-radius: 50%;
+    display: flex; 
+    justify-content: center; 
+    align-items: center; 
+    font-size: 15px;
+}
+
+.navbar-nav .nav-link {
+    color: #ffffff !important; 
+    font-size: 14px; 
+    font-weight: 500;
+}
+
+.navbar-nav .nav-link:hover, .active-link {
+    color: #21e561 !important;
+}
+
+/* 2. HERO SECTION */
+.hero-section {
+    height: 100vh; 
+    background-color: #7b7b7b; /* Dark grey backdrop from original design */
+    padding-top: 100px;
+}
+
+.hero-title {
+    font-size: 85px; 
+    font-weight: 800; 
+    line-height: 1.05; 
+    letter-spacing: -2px;
+}
+
+.green-text {
+    color: #21e561 !important;
+}
+
+.train-btn {
+    border-radius: 30px; 
+    padding: 10px 22px; 
+    font-size: 13px; 
+    font-weight: bold;
+}
+
+/* 3. FOOTER CUSTOM OVERRIDES */
+.fitness-footer {
+    border-top: 1px solid #ddd;
+}
+
+.f-title {
+    font-size: 19px; 
+    font-weight: bold; 
+    color: #111; 
+    margin-bottom: 10px;
+}
+
+.f-text {
+    font-size: 13px; 
+    line-height: 1.6;
+}
+
+/* Force dark footer background and make links visible */
+.main-dark-footer {
+    background-color: #000000 !important; 
+}
+
+/* Quick color fix for text hidden inside the dark block */
+.main-dark-footer p, 
+.main-dark-footer span,
+.main-dark-footer h2 {
+    color: #ffffff !important;
+}
+
+.main-dark-footer .text-muted {
+    color: #888888 !important; /* Keeps labels slightly dim just like the original */
+}
+
+.sub-link {
+    color: #888888 !important;
+}
+
+.sub-link:hover {
+    color: #21e561 !important;
+}
+
+/* Map widget box layout */
+.map-box {
+    position: relative; 
+    width: 120px; 
+    height: 75px; 
+    background-color: #222; 
+    border-radius: 4px; 
+    overflow: hidden;
+    border: 1px solid #333;
+}
+
+.map-tag {
+    position: absolute; 
+    top: 4px; 
+    left: 4px; 
+    background: rgba(255, 255, 255, 0.9);
+    color: #000 !important; 
+    font-size: 9px; 
+    font-weight: bold; 
+    padding: 2px 5px; 
+    border-radius: 2px;
+}
+
+/* WhatsApp circle icon overlay */
+.wa-float {
+    position: fixed; 
+    bottom: 25px; 
+    right: 25px; 
+    background-color: #00a884; 
+    color: white;
+    width: 55px; 
+    height: 55px; 
+    border-radius: 50%; 
+    display: flex; 
+    justify-content: center; 
+    align-items: center;
+    font-size: 28px; 
+    box-shadow: 0 4px 8px rgba(0,0,0,0.3); 
+    text-decoration: none; 
+    z-index: 1000;
+}
+
+.wa-float:hover {
+    color: white;
+}
+
+@media (max-width: 768px) {
+    .hero-title { font-size: 55px; }
+}

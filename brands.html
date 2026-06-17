@@ -1,0 +1,195 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formula Fitness India</title>
+    
+    <!-- 1. BOOTSTRAP 5 CSS LINK (From working cdnjs server) -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+    
+    <!-- Font Awesome Link for Icons -->
+    <link rel="stylesheet" href="https://cloudflare.com">
+    <!-- Link to your external custom CSS file -->
+    <link rel="stylesheet" href="./brands.css">
+
+</head>
+<body>
+
+    <!-- NAVBAR (Using Bootstrap layout classes) -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-black fixed-top py-3">
+        <div class="container-fluid px-4">
+            <!-- Brand Logo -->
+            <a class="navbar-brand" href="#">
+                <img src="https://th.bing.com/th/id/OIP.vy80UOujfUw3HhmAVShQsQHaH6?w=185&h=198&c=7&r=0&o=7&dpr=1.3&pid=1.7&rm=3" alt="Logo" height="35" width="35" style="border-radius: 50%;">
+
+            </a>
+            
+            <!-- Navbar links aligned center using Bootstrap flex utilities -->
+            <div class="collapse navbar-collapse justify-content-center d-flex" id="navRes">
+                <ul class="navbar-nav d-flex flex-row gap-4 mb-0">
+                   <li class="nav-item">
+    <a class="nav-link active-link" href="./fitness.html">Home</a>
+</li>
+<li class="nav-item">
+    <a class="nav-link" href="./training.html">Training <i class="fa-solid fa-caret-down ms-1" style="font-size: 11px;"></i></a>
+</li>
+<li class="nav-item">
+    <a class="nav-link" href="./gym.html">Build Your Gym <i class="fa-solid fa-caret-down ms-1" style="font-size: 11px;"></i></a>
+</li>
+    <li class="nav-item">
+    <a class="nav-link" href="./brands.html">Brands <i class="fa-solid fa-caret-down ms-1" style="font-size: 11px;"></i></a>
+</li>
+<li class="nav-item">
+    <a class="nav-link" href="./about.html">About <i class="fa-solid fa-caret-down ms-1" style="font-size: 11px;"></i></a>
+</li>
+                    <li class="nav-item"><a class="nav-link" href="#">Policies <i class="fa-solid fa-caret-down ms-1" style="font-size: 11px;"></i></a></li>
+<li class="nav-item">
+    <a class="nav-link" href="./getin.html">Get In Touch</a>
+</li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+       <!-- ================= MAIN BRANDS LAYOUT (Replace the middle content with this) ================= -->
+    <section class="brands-section-wrapper bg-white">
+        <div class="container px-4">
+            <div class="row g-5 align-items-start">
+                
+                
+                <div class="col-md-6 text-start">
+                    <!-- Brand Logo Image Placeholder -->
+                    <div class="brand-logo-container mb-4">
+                        <img src="https://tse2.mm.bing.net/th/id/OIP.E88-A-B5ZC4jWUB5JhdcMQHaEK?rs=1&pid=ImgDetMain&o=7&rm=3" alt="Aerofit Logo" class="img-fluid brand-banner-pic">
+                    </div>
+                    
+                    <!-- Capsule Product Catalog Green Button -->
+                    <a href="#" class="btn-product-catalog mb-5">Product Catalog <i class="fa-solid fa-chevron-right ms-1"></i></a>
+                    
+                    <!-- Descriptive Paragraph Blocks -->
+                    <h4 class="brand-intro-heading fw-bold mb-4">Introducing Nityasach Fitness Pvt Ltd - A Revolutionary Destination for Premium Fitness Equipment & Sports Goods</h4>
+                    
+                    <p class="brand-desc-text text-muted mb-4">
+                        Before we dive into our story, let's first pay homage to our founding pillar, M/s. Sachdev Sports Co. Originating in 1928 by the visionary late Shri. Ram Ratan Sachdev hails from Sialkot, Pakistan, and later established roots in Hyderabad, India. What started as a modest sports showroom grew steadily, driven by his unwavering dedication and interactions with customers.
+                    </p>
+                    
+                    <p class="brand-desc-text text-muted">
+                        Over time, guided by our founder's principles, M/s. Sachdev Sports Co emerged as a reputable supplier of quality sports goods, becoming a prominent name in Andhra Pradesh & Telangana States.
+                    </p>
+                </div>
+
+                <!-- RIGHT COLUMN: Stacked Image Gallery Showcase -->
+                <div class="col-md-6">
+                    <div class="d-flex flex-column gap-4 brand-gallery-stack">
+                        <!-- Top Showcase Picture -->
+                        <div class="gallery-photo-card shadow-sm">
+                            <img src="data:image/webp;base64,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" alt="Gym Commercial Showroom">
+                        </div>
+                        <!-- Bottom Showcase Picture -->
+                        <div class="gallery-photo-card shadow-sm">
+                            <img src="https://th.bing.com/th/id/OIP.74d-rmeyHDkNwM0Au4aqQwHaHa?w=185&h=185&c=7&r=0&o=7&dpr=1.3&pid=1.7&rm=3" alt="Premium Fitness Setup">
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+    <!-- ============================================================================================== -->
+
+
+    <!-- FOOTER WRAPPER -->
+    <footer class="fitness-footer">
+        <!-- WHITE FEATURES SECTION (Using Bootstrap Grid System) -->
+        <div class="bg-white text-dark py-5 border-top">
+            <div class="container px-4">
+                <div class="row g-4">
+                    <div class="col-md-4">
+                        <h3 class="f-title">Fast and Reliable Delivery</h3>
+                        <p class="f-text text-muted">We at Formula Fitness™ India offer fast and reliable delivery services. We ensure that your products reach safely.</p>
+                    </div>
+                    <div class="col-md-4">
+                        <h3 class="f-title">Empowering Relationships</h3>
+                        <p class="f-text text-muted">We foster a collaborative atmosphere where relationships inspire growth and personal transformations.</p>
+                    </div>
+                    <div class="col-md-4">
+                        <h3 class="f-title">Innovation and Excellence</h3>
+                        <p class="f-text text-muted">We seek new ways to empower our clients to experience the latest advancements and wellness practices.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- BLACK MAIN FOOTER SECTION (Using Bootstrap Grid System) -->
+        <div class="bg-black text-white py-5 border-top border-secondary">
+            <div class="container px-4">
+                <div class="row g-4">
+                    <div class="col-md-4">
+                        <p><a href="mailto:support@formulafitnessindia.com" class="text-white text-decoration-underline">support@formulafitnessindia.com</a></p>
+                        <p class="text-muted small mb-1">Retail | <span class="text-white">+91 86042-75460</span></p>
+                        <p class="text-muted small mb-0">Training | <span class="text-white">+91 78001-67677</span></p>
+                    </div>
+                    <div class="col-md-4">
+                        <p class="text-muted small" style="line-height:1.6;">7/1, Manas Nagar, Near Lohia Path, Lucknow, UP - 226001, IN</p>
+                        <p class="text-muted small">Mon - Sat | <span class="text-white">11:00 am - 8:00 pm</span></p>
+                    </div>
+                    <div class="col-md-4 text-md-end">
+                        <div class="d-flex align-items-center justify-content-md-end gap-2 mb-3">
+<img src="https://th.bing.com/th/id/OIP.bAGLCvx3l3mfE7RugbRnHwHaE7?w=239&h=180&c=7&r=0&o=7&dpr=1.3&pid=1.7&rm=3" alt="Mini Logo" height="24" width="24" style="border-radius: 50%;">
+
+                            <h2 class="h5 mb-0 fw-bold">Fit. Fast. Forever.</h2>
+                        </div>
+                        <div class="map-box ms-auto">
+    <div class="map-tag">Maps <i class="fa-solid fa-arrow-up-right-from-square"></i></div>
+    <img src="https://th.bing.com/th/id/OIP.kpvY9zhWdnEMEkFE81uarwHaHa?w=191&h=191&c=7&r=0&o=7&dpr=1.3&pid=1.7&rm=3" alt="Lucknow Map Location" class="w-100 h-100" style="object-fit: cover;">
+</div>
+
+                    </div>
+                </div>
+
+                <!-- MIDDLE SUB-LINKS ROW -->
+                <div class="row pt-4 mt-3 border-top border-secondary g-2">
+                    <div class="col-6 col-md-4">
+                        <ul class="list-unstyled small d-flex flex-column gap-1 mb-0">
+                            <li><a href="#" class="text-muted text-decoration-none sub-link">Memberships</a></li>
+                            <li><a href="#" class="text-muted text-decoration-none sub-link">Privacy Policy</a></li>
+                        </ul>
+                    </div>
+                    <div class="col-6 col-md-4">
+                        <ul class="list-unstyled small d-flex flex-column gap-1 mb-0">
+                            <li><a href="#" class="text-muted text-decoration-none sub-link">Build Your Gym</a></li>
+                            <li><a href="#" class="text-muted text-decoration-none sub-link">Terms of Use</a></li>
+                        </ul>
+                    </div>
+                    <div class="col-12 col-md-4 text-md-end mt-2 mt-md-0">
+                        <span class="text-muted small me-3">Site Map</span>
+                        <div class="d-inline-flex gap-3">
+                            <a href="#" class="text-white"><i class="fa-brands fa-facebook-f"></i></a>
+                            <a href="#" class="text-white"><i class="fa-brands fa-instagram"></i></a>
+                            <a href="#" class="text-white"><i class="fa-brands fa-linkedin-in"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- PAYMENTS & COPYRIGHT ROW -->
+                <div class="row align-items-center pt-3 mt-3 border-top border-secondary g-2">
+                    <div class="col-md-6 text-muted opacity-75 d-flex gap-2" style="font-size:18px;">
+                        <i class="fa-brands fa-cc-visa"></i><i class="fa-brands fa-cc-mastercard"></i>
+                    </div>
+                    <div class="col-md-6 text-md-end">
+                        <p class="mb-0 text-muted" style="font-size:10px;">Copyright © 2026 Formula Fitness™ India. All rights reserved.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- WHATSAPP FLOATING BADGE -->
+<a href="https://wa.me" class="wa-float" target="_blank">
+    <img src="https://tse2.mm.bing.net/th/id/OIP.W4fCqW-hn9B_HtqCv4oGIgHaHa?pid=ImgDet&w=187&h=187&c=7&dpr=1.3&o=7&rm=3" alt="WhatsApp" style="width: 100%; height: 100%; padding: 10px;">
+</a>
+
+</body>
+</html>
